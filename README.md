@@ -1,7 +1,7 @@
 # tiny-checkers engine — 4 KB Python
 
 A checkers (English draughts) engine for the make.fun `tiny-checkers-01` run, written in
-4,092 bytes of Python 3.13 standard library only. `main.py` is the whole engine: no imports
+4 KB of Python 3 standard library only. `main.py` is the whole engine: no imports
 beyond `json`, `os`, `sys` and `urllib.request`, and no file of this repository is read,
 imported or run.
 
